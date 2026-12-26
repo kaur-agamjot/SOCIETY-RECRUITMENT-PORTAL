@@ -1,6 +1,6 @@
 # Society recruitment website
 
-A very simple and basic website which contains description of 6 societies and an application window.
+A basic website containing description of 6 societies and an application window.
 My website uses basic html and a little bit of css that I learnt not quite long ago. 
 This project is not complete, I am still developing it so kindly come back later :)
 
